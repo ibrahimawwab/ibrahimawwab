@@ -50,6 +50,7 @@ Please use the relevant repository's issue tracker and contribution guidelines f
 
 - **Website:** [Ibrahim Awwab professional portfolio](https://ibrahimawwab.github.io/)
 - **LinkedIn:** [Ibrahim Awwab](https://www.linkedin.com/in/ibrahimawwab/)
+- **Writing services:** [Medical and scientific writing for laboratories and health education teams](https://www.linkedin.com/services/page/281552348790742095/?viewAsBuyer=true)
 - **GitHub:** [@ibrahimawwab](https://github.com/ibrahimawwab)
 - **ORCID:** [0009-0008-7559-4698](https://orcid.org/0009-0008-7559-4698)
 - **Google Scholar:** [Research profile](https://scholar.google.com/citations?user=TQ3X-9cAAAAJ)

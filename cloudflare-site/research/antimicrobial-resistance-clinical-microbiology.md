@@ -19,7 +19,7 @@ canonical: "https://headless-ysmtoxtllnl-ibrahimawwab-140c.wix-site-host.com/ant
 
 **Author:** Dr. Ibrahim Awwab · **Published:** 18 December 2026 · **Article type:** Narrative literature review
 
-![Antimicrobial susceptibility testing by disk diffusion on an agar plate](https://static.wixstatic.com/media/ae621e_4e5991ec42114406b7f98161040b5215~mv2.jpg)
+![Antimicrobial susceptibility testing by disk diffusion on an agar plate](https://upload.wikimedia.org/wikipedia/commons/7/7a/Antibiotic_disk_diffusion.jpg)
 
 *Image: Microrao, Wikimedia Commons. Released into the public domain. [Source and licensing](https://commons.wikimedia.org/wiki/File:Antibiotic_disk_diffusion.jpg).*
 

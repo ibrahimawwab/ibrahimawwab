@@ -15,6 +15,14 @@ keywords:
 canonical: "https://headless-ysmtoxtllnl-ibrahimawwab-140c.wix-site-host.com/antimicrobial-resistance.html"
 ---
 
+# Antimicrobial Resistance in Clinical Bacterial Pathogens: Mechanisms, Diagnostic Challenges, and Implications for Clinical Microbiology
+
+**Author:** Dr. Ibrahim Awwab · **Published:** 18 December 2026 · **Article type:** Narrative literature review
+
+![Antimicrobial susceptibility testing by disk diffusion on an agar plate](https://static.wixstatic.com/media/ae621e_4e5991ec42114406b7f98161040b5215~mv2.jpg)
+
+*Image: Microrao, Wikimedia Commons. Released into the public domain. [Source and licensing](https://commons.wikimedia.org/wiki/File:Antibiotic_disk_diffusion.jpg).*
+
 [← Back to publications](https://headless-ysmtoxtllnl-ibrahimawwab-140c.wix-site-host.com/publications.html)
 **Scope and transparency.** This is an independently prepared narrative review based on the cited scientific and public-health literature. It is not a report of original laboratory experiments, patient data, or a peer-reviewed journal publication. It does not provide patient-specific treatment advice. The evidence base and references should be checked against the original sources before clinical use.
 
